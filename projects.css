@@ -135,13 +135,26 @@
   display: block;
 }
 
+.project-label--prototype {
+  color: #fbbf24;
+}
+
 .project-title {
   font-family: "Inter", sans-serif;
   font-size: 28px;
   font-weight: 700;
   color: var(--color-text-primary);
-  margin-bottom: 20px;
+  margin-bottom: 12px;
   line-height: 1.2;
+}
+
+.project-tagline {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  margin: 0 0 18px;
+  line-height: 1.5;
 }
 
 .project-description {
@@ -159,6 +172,25 @@
   line-height: 1.6;
   color: var(--color-text-secondary);
   margin: 0;
+}
+
+.project-highlights {
+  margin: 14px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-highlights li {
+  font-family: "Inter", sans-serif;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.project-highlights li::marker {
+  color: var(--color-accent-gray);
 }
 
 .project-tech {
@@ -206,6 +238,17 @@
   transition: all var(--transition-normal);
 }
 
+.project-link--repo {
+  width: auto;
+  padding: 0 16px;
+  gap: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  border-color: var(--color-accent-gray);
+  color: var(--color-accent-gray);
+}
+
 .project-link:hover {
   background-color: var(--color-accent-gray);
   color: var(--color-bg-primary);
@@ -237,24 +280,36 @@
     background-repeat: no-repeat;
   }
 
-  .featured-project.right-image:nth-child(1) {
+  .featured-project.detent-project {
+    background-image: url("images/detent.svg");
+  }
+
+  .featured-project.datum-project {
+    background-image: url("images/datum.svg");
+  }
+
+  .featured-project.mandrel-project {
+    background-image: url("images/mandrel.svg");
+  }
+
+  .featured-project.lintech-project {
     background-image: url("images/lintechautomobilegarage.png");
   }
 
   /* Specific background images for each project */
-  .featured-project.left-image:nth-child(2) {
+  .featured-project:nth-child(5) {
     background-image: url("images/workeafricafrontend.png");
   }
 
-  .featured-project.right-image:nth-child(3) {
+  .featured-project:nth-child(6) {
     background-image: url("images/workeafricabackend.png");
   }
 
-  .featured-project.left-image:nth-child(4) {
+  .featured-project:nth-child(7) {
     background-image: url("images/greenpulseai.png");
   }
 
-  /* Dark overlay for better text readability - stronger for ClimateWise and Ajirawise */
+  /* Dark overlay for better text readability */
   .featured-project::before {
     content: "";
     position: absolute;
@@ -262,19 +317,17 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(10, 25, 47, 0.85);
+    background: rgba(10, 25, 47, 0.88);
     z-index: 1;
   }
 
-  /* Make ClimateWise and Ajirawise backgrounds much more subtle */
-  .featured-project.left-image:nth-child(2)::before,
-  .featured-project.right-image:nth-child(3)::before {
+  .featured-project:nth-child(5)::before,
+  .featured-project:nth-child(6)::before {
     background: rgba(10, 25, 47, 0.92);
   }
 
-  /* Keep Portfolio background more visible */
-  .featured-project.left-image:nth-child(4)::before {
-    background: rgba(10, 25, 47, 0.75);
+  .featured-project:nth-child(7)::before {
+    background: rgba(10, 25, 47, 0.78);
   }
 
   /* On mobile, always show content over image background */
