@@ -425,6 +425,18 @@
   order: 5;
 }
 
+.other-projects-grid > .project-detent {
+  order: 0;
+}
+
+.other-projects-grid > .project-datum {
+  order: 0;
+}
+
+.other-projects-grid > .project-mandrel {
+  order: 0;
+}
+
 .other-projects-grid > .project-climatewise {
   order: 1;
 }
