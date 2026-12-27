@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none" role="img" aria-label="Datum Structural CI/CD Linter diagram showing Building Graph ingestion and Eurocode 2, BS 8110, and ACI 318 compliance checks">
+  <rect width="800" height="480" rx="12" fill="#0A192F"/>
+  <rect x="0.5" y="0.5" width="799" height="479" rx="11.5" stroke="#233554"/>
+
+  <g stroke="#64FFDA" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="96" x2="800" y2="96"/>
+    <line x1="0" y1="192" x2="800" y2="192"/>
+    <line x1="0" y1="288" x2="800" y2="288"/>
+    <line x1="0" y1="384" x2="800" y2="384"/>
+    <line x1="200" y1="0" x2="200" y2="480"/>
+    <line x1="400" y1="0" x2="400" y2="480"/>
+    <line x1="600" y1="0" x2="600" y2="480"/>
+  </g>
+
+  <!-- Header Bar -->
+  <rect x="0" y="0" width="800" height="46" rx="12" fill="#112240"/>
+  <rect x="0" y="34" width="800" height="12" fill="#112240"/>
+  <line x1="0" y1="46" x2="800" y2="46" stroke="#233554"/>
+  <circle cx="24" cy="23" r="5" fill="#FF5F56" fill-opacity="0.85"/>
+  <circle cx="42" cy="23" r="5" fill="#FFBD2E" fill-opacity="0.85"/>
+  <circle cx="60" cy="23" r="5" fill="#27C93F" fill-opacity="0.85"/>
+  <text x="84" y="27" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">datum lint --codes EC2,BS8110,ACI318 ./deliverables</text>
+  <rect x="668" y="13" width="110" height="20" rx="10" fill="#64FFDA" fill-opacity="0.12" stroke="#64FFDA" stroke-opacity="0.5"/>
+  <text x="723" y="27" fill="#64FFDA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" text-anchor="middle">BUILDING GRAPH</text>
+
+  <!-- Left Column: Building Graph -->
+  <rect x="30" y="76" width="328" height="368" rx="10" fill="#112240" stroke="#233554"/>
+  <text x="50" y="106" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">INGESTION &amp; BUILDING GRAPH</text>
+
+  <rect x="50" y="126" width="84" height="30" rx="6" fill="#0A192F" stroke="#233554"/>
+  <text x="92" y="145" fill="#CCD6F6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">DXF / CAD</text>
+  <rect x="144" y="126" width="88" height="30" rx="6" fill="#0A192F" stroke="#233554"/>
+  <text x="188" y="145" fill="#CCD6F6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">IFC / BIM</text>
+  <rect x="242" y="126" width="96" height="30" rx="6" fill="#0A192F" stroke="#233554"/>
+  <text x="290" y="145" fill="#CCD6F6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">Calc Packs</text>
+
+  <path d="M92 156 L92 182 L194 182 L194 206" stroke="#495670" stroke-width="1.4"/>
+  <path d="M188 156 L188 206" stroke="#495670" stroke-width="1.4"/>
+  <path d="M290 156 L290 182 L194 182" stroke="#495670" stroke-width="1.4"/>
+  <polygon points="189,204 194,214 199,204" fill="#64FFDA"/>
+
+  <line x1="194" y1="262" x2="112" y2="334" stroke="#64FFDA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="194" y1="262" x2="276" y2="334" stroke="#64FFDA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="112" y1="356" x2="276" y2="356" stroke="#495670" stroke-dasharray="4 4" stroke-width="1.2"/>
+
+  <rect x="132" y="218" width="124" height="46" rx="8" fill="#0A192F" stroke="#64FFDA" stroke-width="1.4"/>
+  <text x="194" y="238" fill="#64FFDA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">Slab S2</text>
+  <text x="194" y="254" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="middle">h=200mm · C30/37</text>
+
+  <rect x="48" y="332" width="128" height="50" rx="8" fill="#2A1420" stroke="#F87171" stroke-width="1.4"/>
+  <text x="112" y="353" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">Beam B1</text>
+  <text x="112" y="370" fill="#F87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="middle">As,prov &lt; As,min</text>
+
+  <rect x="212" y="332" width="126" height="50" rx="8" fill="#0E2A35" stroke="#64FFDA" stroke-width="1.4"/>
+  <text x="275" y="353" fill="#64FFDA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">Column C4</text>
+  <text x="275" y="370" fill="#CCD6F6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="middle">N_Ed/N_Rd = 0.71</text>
+
+  <text x="194" y="420" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" text-anchor="middle">142 nodes · 318 load-path edges</text>
+
+  <!-- Right Column: Structural Linter Output -->
+  <rect x="378" y="76" width="392" height="368" rx="10" fill="#071324" stroke="#233554"/>
+  <text x="398" y="106" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">CI/CD COMPLIANCE AUDIT</text>
+  <line x1="378" y1="120" x2="770" y2="120" stroke="#1D2D50"/>
+
+  <rect x="398" y="140" width="48" height="20" rx="4" fill="#EF4444" fill-opacity="0.18"/>
+  <text x="422" y="154" fill="#F87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">FAIL</text>
+  <text x="456" y="154" fill="#E6F1FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">EC2 §9.2.1.1 · Beam B1</text>
+  <text x="398" y="177" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Min tension steel violated: 339mm² &lt; 392mm²</text>
+  <text x="398" y="196" fill="#8892B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">source: beam_schedule.xlsx · row 14</text>
+  <line x1="398" y1="216" x2="750" y2="216" stroke="#1D2D50"/>
+
+  <rect x="398" y="234" width="48" height="20" rx="4" fill="#F59E0B" fill-opacity="0.18"/>
+  <text x="422" y="248" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">WARN</text>
+  <text x="456" y="248" fill="#E6F1FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ACI 318 §20.5 · Slab S2</text>
+  <text x="398" y="271" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Nominal cover 20mm near exposure threshold</text>
+  <line x1="398" y1="292" x2="750" y2="292" stroke="#1D2D50"/>
+
+  <rect x="398" y="310" width="48" height="20" rx="4" fill="#64FFDA" fill-opacity="0.16"/>
+  <text x="422" y="324" fill="#64FFDA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">PASS</text>
+  <text x="456" y="324" fill="#E6F1FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">BS 8110 §3.8 · Column C4</text>
+  <text x="398" y="347" fill="#A8B2D1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Axial + biaxial bending utilization verified</text>
+
+  <rect x="398" y="382" width="352" height="40" rx="6" fill="#112240" stroke="#233554"/>
+  <text x="414" y="406" fill="#CCD6F6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Audit: 28 passed · 1 warning · </text>
+  <text x="615" y="406" fill="#F87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">1 blocking</text>
+</svg>
